@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Champions League 2026 - Contact us for any inquiries about the tournament.">
+  <title>Contact Us | Champions League 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="loader-wrapper"><div class="loader"></div></div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><i class="fas fa-trophy"></i> Champions <span>League</span></a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a><a href="schedule.html">Schedule</a><a href="live-score.html">Live Score</a><a href="teams.html">Teams</a><a href="venues.html">Venues</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="register.html">Register</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-toggle"><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=1920&q=80" alt="Contact">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <h1><i class="fas fa-envelope"></i> Contact Us</h1>
+      <p>Get in touch with our team for any inquiries</p>
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div>
+          <div class="contact-info-card fade-up">
+            <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: #fff; margin-bottom: 28px; text-transform: uppercase;">Get In Touch</h3>
+
+            <div class="contact-item">
+              <div class="icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <h4>Address</h4>
+                <p>123 Sports Avenue, Suite 500<br>New York, NY 10001, USA</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4>Phone</h4>
+                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <p>info@championsleague.com<br>support@championsleague.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Working Hours</h4>
+                <p>Monday — Friday: 9:00 AM — 6:00 PM<br>Saturday: 10:00 AM — 4:00 PM</p>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-card fade-up">
+          <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: #fff; margin-bottom: 28px; text-transform: uppercase;">Send Us a Message</h3>
+
+          <form data-validate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contact-name"><i class="fas fa-user"></i> Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                <div class="form-error">Please enter your name</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email"><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                <div class="form-error">Please enter a valid email</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone"><i class="fas fa-phone"></i> Phone</label>
+                <input type="tel" id="contact-phone" name="phone" placeholder="+1 (555) 000-0000">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject"><i class="fas fa-tag"></i> Subject</label>
+                <select id="contact-subject" name="subject" required>
+                  <option value="">Select a topic</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="registration">Registration Help</option>
+                  <option value="tickets">Ticket Information</option>
+                  <option value="media">Media / Press</option>
+                  <option value="sponsorship">Sponsorship</option>
+                  <option value="other">Other</option>
+                </select>
+                <div class="form-error">Please select a subject</div>
+              </div>
+
+              <div class="form-group full">
+                <label for="contact-message"><i class="fas fa-comment"></i> Message</label>
+                <textarea id="contact-message" name="message" placeholder="How can we help you?" required></textarea>
+                <div class="form-error">Please enter your message</div>
+              </div>
+
+              <div class="form-group full" style="text-align: center;">
+                <button type="submit" class="btn btn-primary" style="width: 100%; max-width: 400px;">
+                  <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Map -->
+      <div class="contact-map fade-up">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2!2d-73.99!3d40.75!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ1JzAwLjAiTiA3M8KwNTknMjQuMCJX!5e0!3m2!1sen!2sus!4v1" loading="lazy" title="Champions League Office Location"></iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><i class="fas fa-trophy"></i> Champions <span>League</span></a>
+          <p>The premier multi-sport tournament bringing together the best athletes and teams from around the globe.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul>
+          <li><a href="schedule.html"><i class="fas fa-chevron-right"></i> Schedule</a></li>
+          <li><a href="live-score.html"><i class="fas fa-chevron-right"></i> Live Score</a></li>
+          <li><a href="teams.html"><i class="fas fa-chevron-right"></i> Teams</a></li>
+          <li><a href="venues.html"><i class="fas fa-chevron-right"></i> Venues</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Support</h4><ul>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="register.html"><i class="fas fa-chevron-right"></i> Registration</a></li>
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><a href="#"><i class="fas fa-location-dot"></i> 123 Sports Avenue, NY</a></li>
+          <li><a href="#"><i class="fas fa-phone"></i> +1 (555) 123-4567</a></li>
+          <li><a href="#"><i class="fas fa-envelope"></i> info@championsleague.com</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Champions League. All Rights Reserved.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

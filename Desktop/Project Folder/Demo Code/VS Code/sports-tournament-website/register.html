@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Champions League 2026 - Register your team or as an individual player for the tournament.">
+  <title>Registration | Champions League 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="loader-wrapper"><div class="loader"></div></div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><i class="fas fa-trophy"></i> Champions <span>League</span></a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a><a href="schedule.html">Schedule</a><a href="live-score.html">Live Score</a><a href="teams.html">Teams</a><a href="venues.html">Venues</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="register.html">Register</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-toggle"><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="https://images.unsplash.com/photo-1532444458054-01a7dd3e9fca?w=1920&q=80" alt="Register">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <h1><i class="fas fa-user-plus"></i> Registration</h1>
+      <p>Register your team or sign up as an individual player</p>
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Register</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width: 800px;">
+      <div class="section-header fade-up">
+        <div class="section-icon"><i class="fas fa-clipboard-list"></i></div>
+        <h2>Register Now</h2>
+        <p>Fill out the form below to register for Champions League 2026. Registration deadline: March 10, 2026.</p>
+      </div>
+
+      <div class="contact-form-card fade-up">
+        <form data-validate>
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="fullname"><i class="fas fa-user"></i> Full Name</label>
+              <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+              <div class="form-error">Please enter your full name</div>
+            </div>
+
+            <div class="form-group">
+              <label for="teamname"><i class="fas fa-users"></i> Team Name</label>
+              <input type="text" id="teamname" name="teamname" placeholder="Enter your team name" required>
+              <div class="form-error">Please enter your team name</div>
+            </div>
+
+            <div class="form-group">
+              <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+              <div class="form-error">Please enter a valid email</div>
+            </div>
+
+            <div class="form-group">
+              <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+              <div class="form-error">Please enter a valid phone number</div>
+            </div>
+
+            <div class="form-group">
+              <label for="sport"><i class="fas fa-futbol"></i> Sport Category</label>
+              <select id="sport" name="sport" required>
+                <option value="">Select a sport</option>
+                <option value="football">Football / Soccer</option>
+                <option value="basketball">Basketball</option>
+                <option value="cricket">Cricket</option>
+                <option value="tennis">Tennis</option>
+                <option value="volleyball">Volleyball</option>
+                <option value="swimming">Swimming</option>
+                <option value="athletics">Athletics / Track</option>
+                <option value="other">Other</option>
+              </select>
+              <div class="form-error">Please select a sport category</div>
+            </div>
+
+            <div class="form-group">
+              <label for="players"><i class="fas fa-hashtag"></i> Number of Players</label>
+              <select id="players" name="players" required>
+                <option value="">Select team size</option>
+                <option value="individual">Individual</option>
+                <option value="5">5 Players</option>
+                <option value="7">7 Players</option>
+                <option value="11">11 Players</option>
+                <option value="15">15 Players</option>
+              </select>
+              <div class="form-error">Please select team size</div>
+            </div>
+
+            <div class="form-group full">
+              <label for="message"><i class="fas fa-comment"></i> Additional Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your team, any special requirements, or questions you may have..."></textarea>
+            </div>
+
+            <div class="form-group full" style="text-align: center;">
+              <button type="submit" class="btn btn-primary" style="width: 100%; max-width: 400px;">
+                <i class="fas fa-paper-plane"></i> Submit Registration
+              </button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+
+      <!-- Registration Info -->
+      <div class="highlights-grid" style="margin-top: 60px;">
+        <div class="highlight-card fade-up">
+          <div class="icon"><i class="fas fa-clock"></i></div>
+          <h3>Mar 10</h3>
+          <p>Registration Deadline</p>
+        </div>
+        <div class="highlight-card fade-up">
+          <div class="icon"><i class="fas fa-dollar-sign"></i></div>
+          <h3>Free</h3>
+          <p>Registration Fee</p>
+        </div>
+        <div class="highlight-card fade-up">
+          <div class="icon"><i class="fas fa-check-circle"></i></div>
+          <h3>24 hrs</h3>
+          <p>Confirmation Time</p>
+        </div>
+        <div class="highlight-card fade-up">
+          <div class="icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7</h3>
+          <p>Support Available</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><i class="fas fa-trophy"></i> Champions <span>League</span></a>
+          <p>The premier multi-sport tournament bringing together the best athletes and teams from around the globe.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul>
+          <li><a href="schedule.html"><i class="fas fa-chevron-right"></i> Schedule</a></li>
+          <li><a href="live-score.html"><i class="fas fa-chevron-right"></i> Live Score</a></li>
+          <li><a href="teams.html"><i class="fas fa-chevron-right"></i> Teams</a></li>
+          <li><a href="venues.html"><i class="fas fa-chevron-right"></i> Venues</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Support</h4><ul>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><a href="#"><i class="fas fa-location-dot"></i> 123 Sports Avenue, NY</a></li>
+          <li><a href="#"><i class="fas fa-phone"></i> +1 (555) 123-4567</a></li>
+          <li><a href="#"><i class="fas fa-envelope"></i> info@championsleague.com</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Champions League. All Rights Reserved.</p>
+        <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
